@@ -1,14 +1,14 @@
 name: 01-Manual
 
-on: workflow_dispatch
-
-inputs:
-  city:
-    type: choice
-    options:
-      - Karachi
-      - Lahore
-      - Islamabad
+on: 
+  workflow_dispatch:
+    inputs:
+      city:
+      type: choice
+      options:
+        - Karachi
+        - Lahore
+        - Islamabad
 
 jobs:
   hello:
