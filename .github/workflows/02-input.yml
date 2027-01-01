@@ -1,14 +1,17 @@
 name: 01-Manual
 
-on: 
+on:
   workflow_dispatch:
     inputs:
       city:
-      type: choice
-      options:
-        - Karachi
-        - Lahore
-        - Islamabad
+        description: "Select a city"
+        type: choice
+        required: true
+        default: Karachi
+        options:
+          - Karachi
+          - Lahore
+          - Islamabad
 
 jobs:
   hello:
