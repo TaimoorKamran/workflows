@@ -2,17 +2,16 @@ name: 01-Manual
 
 on: workflow_dispatch
 
+inputs:
+  city:
+    type: choice
+    options:
+      - Karachi
+      - Lahore
+      - Islamabad
+
 jobs:
   hello:
-    inputs:
-      city:
-        type: choice
-        options:
-          - Karachi
-          - Lahore
-          - Islamabad
-
-
     runs-on: ubuntu-latest
     steps:
       - run: echo "Hello  from ${{ inputs.city }}"
