@@ -1,0 +1,12 @@
+name: 06-workflow_run
+
+on:
+  workflow_run:
+    workflows: [05-needs]
+    types: [completed]
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "This is workflow_run."
