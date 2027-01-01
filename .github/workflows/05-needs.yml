@@ -19,4 +19,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: echo Deploying
-        run: exit 1
+        run: exit 0
