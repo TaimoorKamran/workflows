@@ -1,0 +1,20 @@
+name: 02-inputs
+
+on:
+  workflow_dispatch:
+    inputs:
+      city:
+        description: "Select a city"
+        type: choice
+        required: true
+        default: Karachi
+        options:
+          - Karachi
+          - Lahore
+          - Islamabad
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hello  from ${{ inputs.city }}"

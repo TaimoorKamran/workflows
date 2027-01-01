@@ -1,0 +1,10 @@
+name: 01-Manual
+
+on: workflow_dispatch
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run script
+        run: echo "Hello World"

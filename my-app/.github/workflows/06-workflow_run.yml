@@ -1,0 +1,13 @@
+name: 06-workflow_run
+
+on:
+  workflow_run:
+    workflows: [05-needs]
+    types: [completed]
+
+jobs:
+  hello:
+    if: ${{github.event.workflow_run.conclusion == 'failure'}}
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "05-needs failed!"
