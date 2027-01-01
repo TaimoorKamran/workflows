@@ -18,4 +18,5 @@ jobs:
     needs: test
     runs-on: ubuntu-latest
     steps:
-      run: echo "Deploying"
+      - run: echo "Deploying"
+        run: exit 1
