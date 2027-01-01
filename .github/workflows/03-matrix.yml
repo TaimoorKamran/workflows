@@ -1,4 +1,4 @@
-name: 01-Manual
+name: 03-matrix
 
 on: workflow_dispatch
 
